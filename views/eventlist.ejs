@@ -1,0 +1,77 @@
+<html>
+    <head>
+        <title>
+            <%= locals.title %>
+        </title>
+    </head>
+    <body>
+         <h1>UPCOMING EVENT!</h1>
+         <br> 
+         <div id = "event-list-container">
+            <div class = "profile-container">
+                <a href = "/profile/?">
+                    <button class = "profile"MY PROFILE></button>
+                </a>
+            </div>
+            <ul>
+                <% for(let i of Event_List){ %>
+                    <p><%= i.name%></p>
+                </div>
+                <div class = "view-details-container">
+                    <a href = "/viewdetails/?id=<%=i._id%>">
+                        <button class = "view-details">view-details</button>
+                    </a>
+                </div>
+                <div class = "register-link">
+                    <a href = "/eventregister/?event=<%=i.event%>">
+                        <button class = "register-form">click for  registeration</button>
+                    </a>
+                </div>
+                <% } %>
+            </ul>
+        </div>
+    </body>
+    </html>
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,19 @@
+<html>
+    <head>
+        <title>
+            <%= locals.title %>
+        </title>
+    </head>
+    <body>
+        <div id = "details">
+            <div id = "view-details-container">
+                <p><%= Event_List.name%></p>
+                <p><%= Event_List.date.toLocaleDateString("en-IN")%></p>
+                 <p><%= Event_List.time%></p>
+                <p><%= Event_List.venue%></p>
+                 <p><%= Event_List.coordinator%></p>
+                 <p><%= Event_List.duration%></p>
+            </div>
+        </div>
+    </body>
+    </html>
