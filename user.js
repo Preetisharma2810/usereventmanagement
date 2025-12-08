@@ -129,12 +129,12 @@ app.get('/profile',function (req , res){
         return res.redirect('/login');
     }
     user.find({_id : req.cookies.userId})
-    .populate('participantedIn','name')
+    .populate('participantedIn','name venue date')
     .exec()
     .then((user_id) => {
         console.log(user_id);
         return res.render('profile', {
-            title : "PRFILE",
+            title : "PR0FILE",
             userId : user_id[0]
         });
     }).catch((error) => {

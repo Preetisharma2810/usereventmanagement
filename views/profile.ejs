@@ -70,10 +70,10 @@
                     <i data-lucide="info" class="w-4 h-4 inline mr-1"></i>
                     History
                 </button>
-                <button id="tab-settings-btn" class="tab-button px-6 py-3 transition duration-150">
+                <!-- <button id="tab-settings-btn" class="tab-button px-6 py-3 transition duration-150"> 
                     <i data-lucide="settings" class="w-4 h-4 inline mr-1"></i>
                     Settings
-                </button>
+                </button>-->
             </div>
             <div class="p-6 md:p-8">
                 <div id="tab-details" class="tab-content space-y-4">
@@ -106,7 +106,7 @@
                       <% for(let i of userId.participantedIn){ %>
                         <p><%= i.name%></p>
                         <p><%= i.venue%></p> 
-                        <p><%= i.date%></p> 
+                        <p><%= i.date.toLocaleDateString("en-IN")%></p> 
                          <% } %>
                 </div>
                 <div id="tab-history" class="tab-content hidden">
