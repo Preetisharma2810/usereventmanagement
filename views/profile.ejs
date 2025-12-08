@@ -103,10 +103,10 @@
                             <!-- Save Changes -->
                         <!-- </button> -->
                     <!-- </div> -->
-                      <% for(let i of Event_List.participantedIn){ %>
+                      <% for(let i of userId.participantedIn){ %>
                         <p><%= i.name%></p>
-                          <!-- <p><%= i.venue%></p> -->
-                          <!-- <p><%= i.date%></p> -->
+                        <p><%= i.venue%></p> 
+                        <p><%= i.date%></p> 
                          <% } %>
                 </div>
                 <div id="tab-history" class="tab-content hidden">
