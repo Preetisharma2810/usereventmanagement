@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <title>
+            <%= locals.title%>
+        </title>
+    </head>
+    <body>
+         <h1>Welcome To Event Management System</h1>
+         <br>
+         <div id = "sign up">
+            <h2>Sign up !</h2>
+            <form action = "/signup" method = "post">
+                <label for = "name">ENTER NAME</label>
+                <br>
+                <input type = "name" name = "name" placeholder ="ENTER NAME">
+                <br>
+                <label for = "rollno">ROLL NUMBER</label>
+                <br>
+                <input type = "rollno" name = "rollno"placeholder = "ENTER ROLL NO.">
+                <br>
+                <label for = "e-mail">E-MAIL</label>
+                <br>
+                <input type = "email" name = "email" placeholder = "ENTER E-MAIL">
+                <br>
+                <label for = "password">ENTER PASSWORD</label>
+                <br>
+                <input type = "password" name = "password"placeholder = "PASSWORD">
+                <br>
+                <button id = "cancel">CANCEL</button>
+                <button id = "submitt">SUBMITT</button>
+            </form>
+        </div>
+</body>
+</html>
+   

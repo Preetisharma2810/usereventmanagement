@@ -15,7 +15,11 @@ const user = new mongoose.Schema({
     rollno : {
         type : String,
         required : true
-    }
+    },
+    //array participated in type same rhega ref = eventSchema
+     participantedIn: 
+        [{ type: mongoose.Schema.Types.ObjectId, 
+        ref: 'eventSchema' }]
 });
 const userSchema = mongoose.model('userSchema',user);
 module.exports = userSchema;
